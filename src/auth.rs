@@ -26,6 +26,7 @@ pub struct AuthConfig {
     pub token_pubkey: Option<[u8; 32]>,
     pub allow_hosts: Option<HashSet<[u8; 32]>>,
     pub public_addr: Option<SocketAddr>,
+    pub tls_public_addr: Option<SocketAddr>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -393,10 +394,8 @@ mod tests {
         let peer_fp = [0x11u8; 32];
         let host_fp = [0x22u8; 32];
         let cfg = AuthConfig {
-            token_secret: None,
             token_pubkey: Some(pubkey),
-            allow_hosts: None,
-            public_addr: None,
+            ..AuthConfig::default()
         };
 
         let valid = sign_bearer_token(

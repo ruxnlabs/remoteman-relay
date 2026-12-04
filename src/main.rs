@@ -3,27 +3,49 @@
 use std::net::SocketAddr;
 use std::path::PathBuf;
 
-use anyhow::{Context, Result};
+use anyhow::{Context, Result, bail};
 use clap::Parser;
+use tokio::net::TcpListener;
 use tokio::sync::watch;
 use tracing_subscriber::EnvFilter;
 
 use remoteman_relay::auth::{AuthConfig, decode_fp_hex, load_allow_hosts};
 use remoteman_relay::server::{ServerConfig, run};
+use remoteman_relay::tls::{generate_self_signed_tls, load_tls_from_pem};
 
 #[derive(Debug, Parser)]
 #[command(
     name = "remoteman-relay",
-    about = "Blind, zero-knowledge RMR0 UDP packet relay for remoteman"
+    about = "Blind, zero-knowledge RMR0 UDP and TLS/TCP packet relay for remoteman"
 )]
 struct Args {
     /// UDP listen address.
     #[arg(long, default_value = "0.0.0.0:3478")]
     listen: SocketAddr,
 
-    /// Public socket address peers sign in AUTH transcripts (optional if listen is reachable directly).
+    /// Optional TLS/TCP listen address (for firewalls blocking outbound UDP, e.g. 0.0.0.0:443).
+    #[arg(long)]
+    tls_listen: Option<SocketAddr>,
+
+    /// Public UDP socket address peers sign in AUTH transcripts.
     #[arg(long)]
     public_addr: Option<SocketAddr>,
+
+    /// Public TLS/TCP socket address peers sign in AUTH transcripts.
+    #[arg(long)]
+    tls_public_addr: Option<SocketAddr>,
+
+    /// PEM certificate chain for --tls-listen.
+    #[arg(long)]
+    tls_cert: Option<PathBuf>,
+
+    /// PEM private key for --tls-listen.
+    #[arg(long)]
+    tls_key: Option<PathBuf>,
+
+    /// Generate an ephemeral self-signed TLS certificate for --tls-listen (prints tls_cert_fp).
+    #[arg(long)]
+    tls_self_signed: bool,
 
     /// Shared secret token required in HELLO packets.
     #[arg(long)]
@@ -72,6 +94,32 @@ async fn main() -> Result<()> {
         None => None,
     };
 
+    let tls_listener = match args.tls_listen {
+        Some(tls_addr) => {
+            let (tls_cfg, tls_cert_fp) = match (&args.tls_cert, &args.tls_key, args.tls_self_signed)
+            {
+                (Some(cert), Some(key), false) => load_tls_from_pem(cert, key)?,
+                (None, None, true) => generate_self_signed_tls()?,
+                (Some(_), None, _) | (None, Some(_), _) => {
+                    bail!("--tls-cert and --tls-key must be provided together")
+                }
+                (Some(_), Some(_), true) => {
+                    bail!("cannot combine --tls-self-signed with --tls-cert/--tls-key")
+                }
+                (None, None, false) => {
+                    bail!("--tls-listen requires --tls-cert + --tls-key or --tls-self-signed")
+                }
+            };
+            let listener = TcpListener::bind(tls_addr)
+                .await
+                .with_context(|| format!("bind TLS listener {tls_addr}"))?;
+            let bound = listener.local_addr()?;
+            tracing::info!(tls_listen = %bound, %tls_cert_fp, "remoteman-relay TLS listener ready");
+            Some((listener, tls_cfg))
+        }
+        None => None,
+    };
+
     let cfg = ServerConfig {
         listen: args.listen,
         max_peers: args.max_peers,
@@ -83,6 +131,7 @@ async fn main() -> Result<()> {
             token_pubkey,
             allow_hosts,
             public_addr: args.public_addr,
+            tls_public_addr: args.tls_public_addr,
         },
     };
 
@@ -92,5 +141,5 @@ async fn main() -> Result<()> {
         let _ = shutdown_tx.send(true);
     });
 
-    run(cfg, shutdown_rx).await
+    run(cfg, tls_listener, shutdown_rx).await
 }
