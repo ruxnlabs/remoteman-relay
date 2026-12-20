@@ -42,6 +42,14 @@ docker run --rm -p 3478:3478/udp remoteman-relay --listen 0.0.0.0:3478 --token-s
 
 Teams deploying `remoteman-relay` for automated GPU fleets, headless workstations or embedded streaming can arrange paid pilots, SLA support, custom engineering and commercial licensing through [RUXN LLC Enterprise](https://ruxn.com/enterprise/). Reach us at [x@ruxn.com](mailto:x@ruxn.com).
 
+<!-- LICENSE-SUMMARY:START -->
 ## License
 
-AGPL-3.0-or-later ([LICENSE](LICENSE)). Copyright (C) 2026 RUXN LLC.
+Copyright (C) 2026 RUXN LLC.
+
+Licensed under the **RUXN Personal Use License 1.0** ([LICENSE](LICENSE)): free for individual personal, non-commercial use only, subject to the conditions and restrictions in `LICENSE` (including a strict prohibition on any use by or with Anthropic or Claude products, models, tools or services).
+
+- **Commercial / business use:** requires a separate commercial license from RUXN LLC ([x@ruxn.com](mailto:x@ruxn.com)).
+- **Separate open-source components:** Third-party Rust dependencies remain under their respective permissive licenses as checked by deny.toml.
+- **Earlier releases:** Earlier versions released prior to the license change remain under AGPL-3.0-or-later for those versions.
+<!-- LICENSE-SUMMARY:END -->
