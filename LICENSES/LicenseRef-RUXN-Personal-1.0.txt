@@ -1,0 +1,263 @@
+RUXN Personal Use License
+Version 1.0
+SPDX-License-Identifier: LicenseRef-RUXN-Personal-1.0
+
+Copyright (c) 2026 RUXN LLC. All rights reserved.
+
+Licensor: RUXN LLC ("RUXN", "we", "us")
+Commercial Licensing and Inquiries: x@ruxn.com
+
+Plain-language summary (for convenience only; the numbered sections below control):
+- Free for private, non-commercial personal use by an individual (and immediate household).
+- No commercial, business, workplace, organizational or hosted use.
+- Strictly prohibited for Anthropic, PBC, and for knowingly coding, modifying, training or bundling with Claude models or tools (personal MCP control of your own VM via ruxn-mcp is allowed).
+- Personal non-commercial source forks allowed under this same license (must be renamed and marked if modified); no third-party binaries or installers without permission.
+- Separate open-source components in this repo keep their own licenses.
+
+================================================================================
+
+1. Definitions
+
+1.1 "Software" means the source code, object code, binaries, installers,
+    scripts, documentation, assets and related files in this repository or
+    distribution that are licensed under this License, including any
+    modifications or derivative works thereof, but excluding Separate
+    Components under Section 6.
+
+1.2 "Personal Use" means use solely by an individual natural person, acting
+    exclusively in their private personal capacity on hardware they personally
+    own or personally control (including a single-user personal computer or a
+    dedicated personal server controlled solely by that individual), for hobby,
+    learning, individual student coursework, personal enjoyment or private
+    non-commercial projects, including sharing with members of the individual's
+    immediate household. Personal Use expressly excludes any use:
+    (a) by, for, or on behalf of any corporation, LLC, partnership, employer,
+        client, agency, nonprofit, educational institution (including
+        institutional or lab deployments), government body or other legal
+        entity or organization;
+    (b) in connection with any freelance, contracting, consulting, commercial,
+        production, revenue-generating, business cost-saving or workplace
+        activity (including internal testing, evaluation, development, staging
+        or demos on a personal device); or
+    (c) that provides access, hosting, streaming, remote compute, relay or any
+        service to third parties outside your immediate household, whether paid
+        or free.
+
+1.3 "Restricted Entity" means Anthropic, PBC, and any parent company,
+    subsidiary, affiliate, successor, assign, officer, director, employee,
+    contractor or agent acting on behalf of Anthropic, PBC (or using
+    Anthropic-provided devices, systems or accounts).
+
+1.4 "Restricted AI Tool" means any artificial intelligence or machine-learning
+    model, agent, assistant, coding tool, desktop or web application, CLI, IDE
+    integration, SDK, plugin, extension, API, platform or service developed,
+    operated, trained or branded by or for Anthropic, PBC (including Claude,
+    Claude Code, Claude Desktop, Claude.ai, and any successor, derivative or
+    rebranded version), regardless of whether accessed directly or indirectly
+    through a third-party cloud provider, platform, aggregator, proxy, IDE or
+    wrapper (such as AWS Bedrock, Google Vertex AI, OpenRouter or similar
+    services).
+
+2. Acceptance and Conditional Personal Use Grant
+
+2.1 Acceptance: By downloading, copying, installing, compiling, running,
+    modifying or otherwise using the Software, you accept and agree to be bound
+    by all terms of this License. If you do not agree, do not download, install
+    or use the Software.
+
+2.2 Personal Use and Source Fork Grant: Subject strictly to your compliance
+    with every term in this License, RUXN grants you a limited, non-exclusive,
+    non-transferable, non-sublicensable, royalty-free copyright license for the
+    duration of applicable copyright (unless terminated under Section 8) to:
+    (a) download, compile, install, run and locally modify the Software solely
+        for your own Personal Use; and
+    (b) fork this repository on a public code hosting platform and share
+        unmodified or modified source code solely for Personal Use (or submit
+        patches to RUXN's official repository under CLA.md), provided every
+        copy and fork remains strictly governed by this License (including
+        Section 3) with all copyright, license and attribution notices intact,
+        and any modified fork is clearly marked as modified and renamed so it
+        does not use any RUXN LLC trademark as its name.
+
+2.3 Scope Conditions vs. Contract Terms: Restrictions in this License
+    (including Sections 3 or 4) that touch exclusive copyright rights such as
+    copying, modifying, compiling, distributing or preparing derivative works
+    are express scope limitations and conditions precedent of Section 2.2, and
+    any breach of them is unlicensed copyright infringement. Any other
+    restrictions are binding contractual obligations. All rights not expressly
+    granted are reserved by RUXN.
+
+2.4 Public Fork Inspection: RUXN LLC (as Licensor) may view, copy and test
+    public forks to verify compliance with this License. Contributions
+    submitted to RUXN's official repository are governed by CLA.md; RUXN may
+    only incorporate code from an unsubmitted public fork if the author grants
+    permission or submits it under CLA.md.
+
+3. Strict Prohibition on Anthropic and Claude
+
+As an express condition and exclusion from the grant in Section 2, NO license
+or right of any kind is granted, and all rights are strictly withheld, for any
+download, copying, building, installation, execution, modification, access,
+integration, distribution or use of the Software:
+
+3.1 by any Restricted Entity;
+
+3.2 knowingly by, through, with or in connection with any Restricted AI Tool to
+    copy, read, analyze, write, edit, modify, debug, build, test or reverse
+    engineer the Software or its source code;
+
+3.3 to copy, scrape, index, prompt, train, fine-tune, distill, evaluate or
+    benchmark the Software, its source code or documentation for or with any
+    Restricted AI Tool or any dataset used by a Restricted Entity or Restricted
+    AI Tool; or
+
+3.4 to bundle, embed, wrap, bridge, interface or integrate the Software (or any
+    modified version) with any Restricted Entity or Restricted AI Tool.
+
+Clarification for standard MCP clients: Notwithstanding Sections 3.1 through
+3.4, nothing in Section 3 prohibits an individual natural person (who is not a
+Restricted Entity) from connecting an external MCP client (including through
+ruxn-mcp) solely for Personal Use to interact with their own virtual machine or
+remote host, provided no source code or binaries of the Software are copied,
+modified, scraped, analyzed or used for training.
+
+4. Additional Scope Limitations and Restrictions
+
+As express conditions and scope limitations of Section 2, you may NOT, without
+prior written permission or a separate Commercial License from RUXN:
+
+4.1 Commercial or Organizational Use: Use the Software for any purpose outside
+    Personal Use as defined in Section 1.2.
+
+4.2 Redistribution and Public Builds: Distribute, publish, mirror, resell,
+    rent, lease, lend, sublicense or package compiled binaries, installers,
+    app-store builds or commercial distributions of the Software (or any
+    modified version) to any third party without prior written permission from
+    RUXN.
+
+4.3 Hosted, Cloud or Third-Party Service: Operate, host, stream, rent or offer
+    the Software as a service, cloud desktop, remote-access platform, relay,
+    multi-tenant environment or managed offering for third parties outside your
+    immediate household, whether paid or free.
+
+4.4 Competing Products: Copy, adapt, incorporate or use the Software's source
+    code or binaries to build, supply or commercially benchmark a competing
+    product or service. Independent development of competing software without
+    copying or using the Software is not restricted.
+
+4.5 Notices, Branding and Access Controls: Remove, obscure or alter any
+    copyright notice, license file, third-party notice or RUXN attribution, or
+    bypass, disable or circumvent any license enforcement or technical
+    restriction in the Software.
+
+4.6 Independent Content Carve-Out: Notwithstanding Section 1.2(b), an
+    individual may display the Software in public reviews, tutorials,
+    benchmarks or livestreams (even if ad-supported), provided the Software is
+    not resold, hosted or used to deliver a service to others, and provided
+    Section 3 is strictly respected.
+
+5. Patents and Trademarks
+
+5.1 Limited Patent License: RUXN grants you a non-exclusive, non-transferable,
+    non-sublicensable patent license under patent claims owned by RUXN that are
+    necessarily infringed by the Software as provided by RUXN (excluding patent
+    infringement introduced solely by your modifications), strictly for the
+    Personal Use permitted in Section 2. This patent license terminates
+    automatically and retroactively if you breach this License or initiate or
+    participate in any patent infringement claim or proceeding against RUXN or
+    the Software.
+
+5.2 Trademarks: This License grants no rights to use any trademark, trade name,
+    service mark or logo of RUXN LLC (including "ruxn", "RUXN LLC",
+    "Guesthouse" and "remoteman"), except as required to preserve existing
+    attribution notices under Section 4.
+
+6. Separate and Third-Party Components
+
+Certain subdirectories, kernel drivers, patches, fonts or bundled libraries in
+this repository or distribution are Separate Components governed solely by
+their own open-source or third-party licenses, as identified in REUSE.toml,
+LICENSES/ and THIRD-PARTY.md. Nothing in this License restricts rights granted
+by those separate licenses for those Separate Components standing alone, and
+nothing in those separate licenses expands the rights granted to you for the
+Software under this License.
+
+7. Commercial Licensing and Future Versions
+
+7.1 Commercial License: For business, commercial, organizational, evaluation,
+    redistribution or any other use outside this License, contact RUXN LLC at
+    x@ruxn.com for a separate written Commercial License.
+
+7.2 Future Versions: RUXN may modify this License or release future versions of
+    the Software under different terms at any time. Earlier versions already
+    validly obtained remain governed by the license that accompanied them.
+
+8. Termination and Cure
+
+8.1 Immediate Termination: This License and all rights granted under it
+    terminate automatically and immediately, with no cure period, upon any use
+    by a Restricted Entity (Section 3.1), any willful or knowing breach of
+    Section 3, any commercial or organizational use (Section 4.1), any
+    unauthorized binary distribution (Section 4.2), or any unauthorized hosted
+    service (Section 4.3).
+
+8.2 Cure for Inadvertent Personal Breach: If an individual natural person (not
+    a Restricted Entity) inadvertently commits a breach without knowledge (for
+    example, an IDE or third-party tool silently routing a request to a
+    Restricted AI Tool without the user's knowledge), the License is reinstated
+    if the user ceases the activity and deletes any unauthorized copies within
+    14 days of becoming aware of the breach or receiving written notice from
+    RUXN.
+
+8.3 Effect of Termination: Upon final termination, you must immediately cease
+    all use and permanently delete all copies and modified versions of the
+    Software in your possession or control. Termination does not limit RUXN's
+    legal or equitable remedies, including injunctive relief and statutory
+    damages. Sections 1, 5.2, 6, 8, 9 and 10 survive termination.
+
+9. Disclaimer of Warranty and Limitation of Liability
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS, IMPLIED OR STATUTORY, INCLUDING WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT OR ACCURACY.
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL RUXN LLC OR ITS
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR LOSS OF DATA, PROFITS, REVENUE
+OR BUSINESS INTERRUPTION, ARISING OUT OF OR RELATED TO THIS LICENSE OR THE
+SOFTWARE, UNDER ANY LEGAL THEORY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGES.
+
+Mandatory Statutory Rights: Some jurisdictions (including the European Union
+and the United Kingdom) do not allow the exclusion of certain implied
+warranties or the limitation of liability for death, personal injury, fraud,
+willful misconduct, gross negligence or mandatory statutory product liability.
+Nothing in this License excludes or limits any right or liability that cannot
+lawfully be excluded or limited under applicable mandatory law, and to the
+extent such law applies, RUXN's warranties and liability are limited to the
+maximum extent permitted by that law.
+
+10. General
+
+10.1 Governing Law and Venue: This License is governed by the laws of the State
+     of California, USA, excluding conflict-of-law principles. Any dispute
+     arising under or relating to this License shall be brought exclusively in
+     the state courts located in Los Angeles County, California, or the United
+     States District Court for the Central District of California, and you
+     irrevocably consent to their personal jurisdiction and venue. If you are
+     an individual consumer residing in a jurisdiction whose mandatory law
+     grants you non-waivable local consumer protections or local court access,
+     nothing in this Section 10.1 deprives you of those mandatory protections.
+
+10.2 Severability and Non-Expansion: If any provision of this License is held
+     invalid or unenforceable, it shall be enforced to the maximum extent
+     permitted by law and the remaining provisions shall remain in full force.
+     If any restriction or condition in Sections 2, 3 or 4 is held invalid or
+     unenforceable in your jurisdiction, the license grant in Section 2 does
+     not expand and is void to the extent it would permit the restricted
+     conduct.
+
+10.3 Entire Agreement and No Waiver: This License is the complete agreement
+     between you and RUXN regarding Personal Use of the Software. Failure by
+     RUXN to enforce any right or provision is not a waiver of future
+     enforcement.
