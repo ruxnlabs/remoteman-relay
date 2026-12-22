@@ -4,4 +4,4 @@ version = 1
 path = "**"
 precedence = "override"
 SPDX-FileCopyrightText = "2026 RUXN LLC"
-SPDX-License-Identifier = "LicenseRef-RUXN-Personal-1.0"
+SPDX-License-Identifier = "LicenseRef-RUXN-Personal-1.1"

@@ -1,4 +1,4 @@
-# What cargo deny checks. First-party crates use RUXN Personal Use License 1.0 (license-file = "LICENSE"); dependencies must stay compatible with it.
+# What cargo deny checks. First-party crates use RUXN Personal Use License 1.1 (license-file = "LICENSE"); dependencies must stay compatible with it.
 [graph]
 all-features = true
 
