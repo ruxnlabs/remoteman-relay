@@ -47,7 +47,7 @@ Teams deploying `remoteman-relay` for automated GPU fleets, headless workstation
 
 Copyright (C) 2026 RUXN LLC.
 
-Licensed under the **RUXN Personal Use License 1.0** ([LICENSE](LICENSE)): free for individual personal, non-commercial use only, subject to the conditions and restrictions in `LICENSE` (including a strict prohibition on Anthropic, PBC and on knowingly coding, modifying, training or bundling with Claude models or tools; personal MCP control of your own VM or host via ruxn-mcp is allowed).
+Licensed under the **RUXN Personal Use License 1.1** ([LICENSE](LICENSE)): free for individual personal, non-commercial use only, subject to the conditions and restrictions in `LICENSE` (including no scraping for datasets and no training AI models on the code or docs).
 
 - **Commercial / business use:** requires a separate commercial license from RUXN LLC ([x@ruxn.com](mailto:x@ruxn.com)).
 - **Separate open-source components:** Third-party Rust dependencies remain under their respective permissive licenses as checked by deny.toml.

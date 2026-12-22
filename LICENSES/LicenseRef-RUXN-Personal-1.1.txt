@@ -1,6 +1,6 @@
 RUXN Personal Use License
-Version 1.0
-SPDX-License-Identifier: LicenseRef-RUXN-Personal-1.0
+Version 1.1
+SPDX-License-Identifier: LicenseRef-RUXN-Personal-1.1
 
 Copyright (c) 2026 RUXN LLC. All rights reserved.
 
@@ -10,7 +10,7 @@ Commercial Licensing and Inquiries: x@ruxn.com
 Plain-language summary (for convenience only; the numbered sections below control):
 - Free for private, non-commercial personal use by an individual (and immediate household).
 - No commercial, business, workplace, organizational or hosted use.
-- Strictly prohibited for Anthropic, PBC, and for knowingly coding, modifying, training or bundling with Claude models or tools (personal MCP control of your own VM via ruxn-mcp is allowed).
+- No scraping for datasets, and no training AI models on the code or docs.
 - Personal non-commercial source forks allowed under this same license (must be renamed and marked if modified); no third-party binaries or installers without permission.
 - Separate open-source components in this repo keep their own licenses.
 
@@ -43,20 +43,9 @@ Plain-language summary (for convenience only; the numbered sections below contro
         service to third parties outside your immediate household, whether paid
         or free.
 
-1.3 "Restricted Entity" means Anthropic, PBC, and any parent company,
-    subsidiary, affiliate, successor, assign, officer, director, employee,
-    contractor or agent acting on behalf of Anthropic, PBC (or using
-    Anthropic-provided devices, systems or accounts).
-
-1.4 "Restricted AI Tool" means any artificial intelligence or machine-learning
-    model, agent, assistant, coding tool, desktop or web application, CLI, IDE
-    integration, SDK, plugin, extension, API, platform or service developed,
-    operated, trained or branded by or for Anthropic, PBC (including Claude,
-    Claude Code, Claude Desktop, Claude.ai, and any successor, derivative or
-    rebranded version), regardless of whether accessed directly or indirectly
-    through a third-party cloud provider, platform, aggregator, proxy, IDE or
-    wrapper (such as AWS Bedrock, Google Vertex AI, OpenRouter or similar
-    services).
+1.3 "AI Training" means using material to pre-train, train, fine-tune, distill,
+    evaluate or benchmark any artificial intelligence or machine-learning
+    model, by anyone.
 
 2. Acceptance and Conditional Personal Use Grant
 
@@ -93,33 +82,19 @@ Plain-language summary (for convenience only; the numbered sections below contro
     only incorporate code from an unsubmitted public fork if the author grants
     permission or submits it under CLA.md.
 
-3. Strict Prohibition on Anthropic and Claude
+3. No Scraping or AI Training
 
 As an express condition and exclusion from the grant in Section 2, NO license
-or right of any kind is granted, and all rights are strictly withheld, for any
-download, copying, building, installation, execution, modification, access,
-integration, distribution or use of the Software:
+or right of any kind is granted, and all rights are strictly withheld, to:
 
-3.1 by any Restricted Entity;
+3.1 scrape, crawl or bulk-copy the Software, its source code or documentation
+    to create, extend or supply a dataset or corpus for AI Training;
 
-3.2 knowingly by, through, with or in connection with any Restricted AI Tool to
-    copy, read, analyze, write, edit, modify, debug, build, test or reverse
-    engineer the Software or its source code;
+3.2 use the Software, its source code or documentation, in whole or in part,
+    for AI Training; or
 
-3.3 to copy, scrape, index, prompt, train, fine-tune, distill, evaluate or
-    benchmark the Software, its source code or documentation for or with any
-    Restricted AI Tool or any dataset used by a Restricted Entity or Restricted
-    AI Tool; or
-
-3.4 to bundle, embed, wrap, bridge, interface or integrate the Software (or any
-    modified version) with any Restricted Entity or Restricted AI Tool.
-
-Clarification for standard MCP clients: Notwithstanding Sections 3.1 through
-3.4, nothing in Section 3 prohibits an individual natural person (who is not a
-Restricted Entity) from connecting an external MCP client (including through
-ruxn-mcp) solely for Personal Use to interact with their own virtual machine or
-remote host, provided no source code or binaries of the Software are copied,
-modified, scraped, analyzed or used for training.
+3.3 sell, license or knowingly provide the Software, its source code or
+    documentation to anyone for a purpose described in Section 3.1 or 3.2.
 
 4. Additional Scope Limitations and Restrictions
 
@@ -195,16 +170,13 @@ Software under this License.
 8. Termination and Cure
 
 8.1 Immediate Termination: This License and all rights granted under it
-    terminate automatically and immediately, with no cure period, upon any use
-    by a Restricted Entity (Section 3.1), any willful or knowing breach of
-    Section 3, any commercial or organizational use (Section 4.1), any
-    unauthorized binary distribution (Section 4.2), or any unauthorized hosted
-    service (Section 4.3).
+    terminate automatically and immediately, with no cure period, upon any
+    willful or knowing breach of Section 3, any commercial or organizational
+    use (Section 4.1), any unauthorized binary distribution (Section 4.2), or
+    any unauthorized hosted service (Section 4.3).
 
-8.2 Cure for Inadvertent Personal Breach: If an individual natural person (not
-    a Restricted Entity) inadvertently commits a breach without knowledge (for
-    example, an IDE or third-party tool silently routing a request to a
-    Restricted AI Tool without the user's knowledge), the License is reinstated
+8.2 Cure for Inadvertent Personal Breach: If an individual natural person
+    inadvertently commits a breach without knowledge, the License is reinstated
     if the user ceases the activity and deletes any unauthorized copies within
     14 days of becoming aware of the breach or receiving written notice from
     RUXN.
